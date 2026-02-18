@@ -1,0 +1,13 @@
+# GRC Compliance Checker - Requirements
+# This project uses only Python standard library modules
+# No external dependencies required!
+
+# Python version requirement
+python>=3.6
+
+# Standard library modules used (no installation needed):
+# - platform
+# - subprocess
+# - json
+# - datetime
+# - typing
